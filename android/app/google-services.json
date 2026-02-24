@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "388516428820",
+    "project_id": "smart-health-monitor-3cf0c",
+    "storage_bucket": "smart-health-monitor-3cf0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388516428820:android:4645760ed1dc749b60bb01",
+        "android_client_info": {
+          "package_name": "com.example.smart_health_monitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO1L6f-FNNn1qYeUFzPO53pi2nOdR0g_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
